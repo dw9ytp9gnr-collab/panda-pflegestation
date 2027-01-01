@@ -1,0 +1,17 @@
+{
+  "id":"./",
+  "name":"Panda-Pflegestation – Sanctuary Tycoon",
+  "short_name":"Panda-Station",
+  "description":"Rette Pandas und leite dein eigenes Naturschutzgebiet.",
+  "lang":"de",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "orientation":"any",
+  "theme_color":"#183f35",
+  "background_color":"#e8f0ea",
+  "icons":[
+    {"src":"icons/panda-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/panda-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}

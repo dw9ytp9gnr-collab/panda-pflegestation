@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Panda-Pflegestation</title>
+<meta name="theme-color" content="#183f35"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/panda-192.png"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head>
+<body data-view="map">
+<header class="topbar">
+ <div class="brand"><img src="icon.svg" alt=""><div><h1>Panda-Pflegestation</h1><p>LIVING WORLD · WEB 1.4</p></div></div>
+ <div class="resources">
+  <div class="resource"><span class="res-icon gold">€</span><div><small>Stationsbudget</small><strong id="cash">28.500 €</strong></div></div>
+  <div class="resource"><span class="res-icon green">♣</span><div><small>Bambusvorrat</small><strong id="food">82 kg</strong></div></div>
+  <div class="resource med"><span class="res-icon red">✚</span><div><small>Medizin</small><strong id="meds">18</strong></div></div>
+  <div class="resource"><span class="res-icon lilac">✦</span><div><small>Ruf</small><strong id="rep">8 / 100</strong></div></div>
+ </div>
+ <div class="top-actions"><button class="ghost" id="help" title="Hilfe">?</button><button class="ghost" id="save" title="Spielstand">☰</button></div>
+</header>
+<div class="playbar">
+ <div class="day"><span id="weatherIcon">☀</span><strong id="clock">Tag 1 · 08:00</strong><small id="weather">Sonnig</small><span id="season" class="season">✿ Frühling</span></div>
+ <div class="speed"><button data-speed="0" aria-label="Pause">Ⅱ</button><button data-speed="1" class="active">1×</button><button data-speed="2">2×</button><button data-speed="4">4×</button></div>
+ <div class="summary"><span id="pandaSummary">🐼 2 Pandas</span><span id="welfareSummary">♥ 74% Wohl</span><span id="visitorSummary">♟ 0 Gäste</span><span id="staffSummary">♟ 3 im Dienst</span><span id="balance">+682 €/Tag</span></div>
+</div>
+<main>
+ <aside class="build-panel panel">
+  <div class="panel-heading"><div class="eyebrow">01 / GESTALTEN</div><h2>Bauen</h2><p>Wähle ein Gebäude und eine freie Fläche.</p></div>
+  <div id="categories" class="categories"></div>
+  <div id="catalog" class="catalog"></div>
+  <div class="build-footer"><button id="inspect" class="wide secondary">⌖ &nbsp; Auswählen</button><button id="bulldoze" class="wide secondary">⌫ &nbsp; Entfernen</button></div>
+ </aside>
+ <section class="map-panel" aria-label="Spielfeld">
+  <div class="map-top"><div><div class="eyebrow light">NATURSCHUTZRESERVAT · 143 FELDER</div><h2>Grünes Tal</h2></div><div class="map-tools"><button id="zoomOut" title="Verkleinern">−</button><button id="zoomIn" title="Vergrößern">+</button><button id="zoomReset" title="Zentrieren">⌂</button><button id="labels" title="Gebäudeschilder umschalten" aria-label="Gebäudeschilder umschalten" aria-pressed="true">Aa</button><button id="mapFull" title="Große Kartenansicht" aria-label="Große Kartenansicht" aria-pressed="false">⛶</button></div></div>
+  <div id="mapwrap"><canvas id="map" aria-label="Isometrische Pflegestation"></canvas></div>
+  <div class="map-bottom"><span id="mapHint">Pandas, Personal, Gäste und Gebäude ansehen.</span><button id="place" class="button" hidden>Hier bauen</button><button id="cancelTool" class="secondary" hidden aria-label="Bauwerkzeug beenden">×</button><span class="map-coord" id="coords">13 × 11</span></div>
+  
+ </section>
+ <aside class="manage-panel panel">
+  <div class="panel-heading"><div class="eyebrow">02 / VERSORGEN</div><h2>Deine Station</h2></div>
+  <nav id="tabs" class="tabs">
+   <button data-tab="overview" class="active">Übersicht</button><button data-tab="pandas">Pandas <b id="pandaBadge">2</b></button>
+   <button data-tab="rescue">Rettung <b id="rescueBadge">3</b></button><button data-tab="team">Team</button>
+   <button data-tab="goals">Ziele</button><button data-tab="finance">Finanzen</button><button data-tab="projects">Forschung</button><button data-tab="nature">Natur</button><button data-tab="guests">Gäste</button><button data-tab="life">Live</button>
+  </nav>
+  <div id="detail" class="detail"></div>
+ </aside>
+</main>
+<nav class="mobile-nav" aria-label="Spielbereiche"><button data-view-target="map" aria-current="page"><span>◇</span>Karte</button><button data-view-target="build"><span>▦</span>Bauen</button><button data-view-target="manage"><span>🐼</span>Station</button><button id="mobileJournal"><span>☷</span>Journal</button></nav><footer class="journal"><div class="journal-label"><span>⟡</span><div><strong>Stationsjournal</strong><small>NEUES AUS DEM TAL</small></div></div><div id="latest" class="latest"></div><button id="journalBtn" class="ghost">Alle Ereignisse ›</button><span id="save-status">Lokal gespeichert</span></footer>
+<div class="toast" id="toast" role="status" hidden></div><div id="modal" class="overlay" hidden><div class="dialog" role="dialog" aria-modal="true"><div class="dialog-head"><h2 id="modalTitle"></h2><button id="modalClose" aria-label="Schließen">×</button></div><div id="modalBody"></div></div></div>
+<input id="importFile" type="file" accept=".json,application/json" hidden>
+<script src="core.js"></script><script src="world.js"></script><script src="game.js"></script><script src="offline.js"></script>
+</body></html>

@@ -1,0 +1,1462 @@
+{
+  "version": 1,
+  "time": 360,
+  "cash": 88052.99,
+  "food": 249.57,
+  "meds": 12.86,
+  "rep": 89,
+  "rng": 2140692050,
+  "nextId": 68,
+  "staff": {
+    "care": 3,
+    "vet": 1,
+    "ranger": 1,
+    "service": 2,
+    "guide": 1,
+    "cleaner": 1,
+    "tech": 1
+  },
+  "buildings": [
+    {
+      "id": 1,
+      "type": "path",
+      "x": 0,
+      "y": 5
+    },
+    {
+      "id": 2,
+      "type": "path",
+      "x": 1,
+      "y": 5
+    },
+    {
+      "id": 3,
+      "type": "path",
+      "x": 2,
+      "y": 5
+    },
+    {
+      "id": 4,
+      "type": "path",
+      "x": 3,
+      "y": 5
+    },
+    {
+      "id": 5,
+      "type": "path",
+      "x": 4,
+      "y": 5
+    },
+    {
+      "id": 6,
+      "type": "path",
+      "x": 5,
+      "y": 5
+    },
+    {
+      "id": 7,
+      "type": "path",
+      "x": 6,
+      "y": 5
+    },
+    {
+      "id": 8,
+      "type": "path",
+      "x": 7,
+      "y": 5
+    },
+    {
+      "id": 9,
+      "type": "path",
+      "x": 8,
+      "y": 5
+    },
+    {
+      "id": 10,
+      "type": "path",
+      "x": 9,
+      "y": 5
+    },
+    {
+      "id": 11,
+      "type": "path",
+      "x": 10,
+      "y": 5
+    },
+    {
+      "id": 12,
+      "type": "office",
+      "x": 0,
+      "y": 4
+    },
+    {
+      "id": 13,
+      "type": "habitat",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "id": 14,
+      "type": "quarantine",
+      "x": 5,
+      "y": 4
+    },
+    {
+      "id": 15,
+      "type": "bamboo",
+      "x": 2,
+      "y": 6
+    },
+    {
+      "id": 16,
+      "type": "store",
+      "x": 4,
+      "y": 6
+    },
+    {
+      "id": 17,
+      "type": "enrichment",
+      "x": 7,
+      "y": 4
+    },
+    {
+      "id": 18,
+      "type": "pond",
+      "x": 8,
+      "y": 6
+    },
+    {
+      "id": 24,
+      "type": "clinic",
+      "x": 6,
+      "y": 6
+    },
+    {
+      "id": 25,
+      "type": "habitat",
+      "x": 6,
+      "y": 4
+    },
+    {
+      "id": 26,
+      "type": "path",
+      "x": 11,
+      "y": 5
+    },
+    {
+      "id": 27,
+      "type": "path",
+      "x": 12,
+      "y": 5
+    },
+    {
+      "id": 28,
+      "type": "path",
+      "x": 12,
+      "y": 4
+    },
+    {
+      "id": 29,
+      "type": "path",
+      "x": 12,
+      "y": 3
+    },
+    {
+      "id": 30,
+      "type": "path",
+      "x": 12,
+      "y": 2
+    },
+    {
+      "id": 31,
+      "type": "path",
+      "x": 11,
+      "y": 2
+    },
+    {
+      "id": 32,
+      "type": "path",
+      "x": 10,
+      "y": 2
+    },
+    {
+      "id": 33,
+      "type": "path",
+      "x": 9,
+      "y": 2
+    },
+    {
+      "id": 34,
+      "type": "path",
+      "x": 8,
+      "y": 2
+    },
+    {
+      "id": 35,
+      "type": "path",
+      "x": 7,
+      "y": 2
+    },
+    {
+      "id": 36,
+      "type": "path",
+      "x": 6,
+      "y": 2
+    },
+    {
+      "id": 37,
+      "type": "path",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "id": 38,
+      "type": "path",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "id": 39,
+      "type": "path",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "id": 40,
+      "type": "path",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "id": 41,
+      "type": "path",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "id": 42,
+      "type": "path",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "id": 43,
+      "type": "path",
+      "x": 1,
+      "y": 4
+    },
+    {
+      "id": 44,
+      "type": "greenhouse",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "id": 45,
+      "type": "solar",
+      "x": 10,
+      "y": 3
+    },
+    {
+      "id": 46,
+      "type": "meadow",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "id": 47,
+      "type": "hideout",
+      "x": 7,
+      "y": 3
+    },
+    {
+      "id": 48,
+      "type": "therapy",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "id": 49,
+      "type": "lookout",
+      "x": 12,
+      "y": 1
+    },
+    {
+      "id": 50,
+      "type": "cafe",
+      "x": 11,
+      "y": 6
+    },
+    {
+      "id": 51,
+      "type": "volunteers",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "id": 52,
+      "type": "research",
+      "x": 8,
+      "y": 1
+    },
+    {
+      "id": 53,
+      "type": "visitor",
+      "x": 10,
+      "y": 6
+    },
+    {
+      "id": 54,
+      "type": "forest",
+      "x": 5,
+      "y": 1
+    },
+    {
+      "id": 55,
+      "type": "release",
+      "x": 9,
+      "y": 4
+    },
+    {
+      "id": 56,
+      "type": "meadow",
+      "x": 7,
+      "y": 6
+    },
+    {
+      "id": 57,
+      "type": "bamboo",
+      "x": 3,
+      "y": 6
+    },
+    {
+      "id": 58,
+      "type": "nursery",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "id": 59,
+      "type": "pond",
+      "x": 9,
+      "y": 1
+    },
+    {
+      "id": 60,
+      "type": "gate",
+      "x": 0,
+      "y": 6
+    },
+    {
+      "id": 61,
+      "type": "parking",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "id": 62,
+      "type": "toilet",
+      "x": 5,
+      "y": 6
+    },
+    {
+      "id": 63,
+      "type": "shop",
+      "x": 11,
+      "y": 4
+    },
+    {
+      "id": 64,
+      "type": "staffroom",
+      "x": 6,
+      "y": 1
+    },
+    {
+      "id": 65,
+      "type": "workshop",
+      "x": 7,
+      "y": 1
+    }
+  ],
+  "pandas": [
+    {
+      "id": 19,
+      "name": "Bambus",
+      "age": 6,
+      "health": 100,
+      "hunger": 100,
+      "mood": 100,
+      "ready": 100,
+      "home": 13,
+      "stage": "care",
+      "arrived": 48,
+      "attention": 0,
+      "treatment": 0
+    },
+    {
+      "id": 20,
+      "name": "Fiepsi",
+      "age": 2,
+      "health": 100,
+      "hunger": 100,
+      "mood": 100,
+      "ready": 38.12,
+      "home": 58,
+      "stage": "care",
+      "arrived": 48,
+      "attention": 0,
+      "treatment": 0
+    },
+    {
+      "id": 66,
+      "name": "Momo",
+      "age": 6,
+      "health": 100,
+      "hunger": 100,
+      "mood": 100,
+      "ready": 4,
+      "home": 14,
+      "stage": "quarantine",
+      "arrived": 48,
+      "attention": 0,
+      "treatment": 0
+    }
+  ],
+  "offers": [
+    {
+      "id": 22,
+      "name": "Suki",
+      "age": 8,
+      "health": 70,
+      "expires": 3,
+      "chance": "Pflegefall"
+    },
+    {
+      "id": 23,
+      "name": "Mimi",
+      "age": 2,
+      "health": 61,
+      "expires": 3,
+      "chance": "Pflegefall"
+    },
+    {
+      "id": 67,
+      "name": "Flocke",
+      "age": 5,
+      "health": 44,
+      "expires": 4,
+      "chance": "Eilige Rettung"
+    }
+  ],
+  "log": [
+    {
+      "time": 288,
+      "title": "Tag 3 · Sonnig",
+      "desc": "Tagesabschluss: 5.866 €",
+      "kind": "good"
+    },
+    {
+      "time": 216,
+      "title": "Fiepsi zieht um",
+      "desc": "Die Rehabilitation kann beginnen.",
+      "kind": "good"
+    },
+    {
+      "time": 144,
+      "title": "Meilenstein: Ein beliebtes Reservat",
+      "desc": "+2.800 € Förderung, +3 Ruf.",
+      "kind": "good"
+    },
+    {
+      "time": 144,
+      "title": "Meilenstein: Willkommen im Tal",
+      "desc": "+1.800 € Förderung, +3 Ruf.",
+      "kind": "good"
+    },
+    {
+      "time": 144,
+      "title": "Tag 2 · Bambusregen",
+      "desc": "Tagesabschluss: -68.361 €",
+      "kind": "warn"
+    },
+    {
+      "time": 48,
+      "title": "Momo gerettet",
+      "desc": "Die Quarantäne beginnt. Sorge für Versorgung und tierärztliche Hilfe.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Meilenstein: Service mit Herz",
+      "desc": "+2.200 € Förderung, +3 Ruf.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Techniker eingestellt",
+      "desc": "Dein Team wächst.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Reinigungskraft eingestellt",
+      "desc": "Dein Team wächst.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Naturguide eingestellt",
+      "desc": "Dein Team wächst.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Servicekraft eingestellt",
+      "desc": "Dein Team wächst.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Servicekraft eingestellt",
+      "desc": "Dein Team wächst.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Tierpfleger eingestellt",
+      "desc": "Dein Team wächst.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Meilenstein: Erste Hilfe",
+      "desc": "+2.400 € Förderung, +3 Ruf.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Tierarzt eingestellt",
+      "desc": "Dein Team wächst.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Betriebshof gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Personalhaus gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Panda-Laden gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Sanitärstation gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Mobilitätsplatz gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Besucherempfang gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Wasser & Schatten gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Jungtierhaus gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Bambusgarten gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Meilenstein: Blühendes Tal",
+      "desc": "+1.500 € Förderung, +3 Ruf.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Blumenwiese gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Auswilderungszentrum gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Waldgehege gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Meilenstein: Natur-Akademie",
+      "desc": "+2.500 € Förderung, +3 Ruf.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Info-Pavillon gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Forschungsstation gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Freiwilligenhaus gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Bambus-Café gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Natur-Aussichtspunkt gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Therapieparcours gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Ruhe-Insel gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Blumenwiese gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Meilenstein: Grüne Energie",
+      "desc": "+2.100 € Förderung, +3 Ruf.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Solaranlage gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    },
+    {
+      "time": 48,
+      "title": "Bambus-Gewächshaus gebaut",
+      "desc": "Neuer Baustein deiner Pflegestation.",
+      "kind": "good"
+    }
+  ],
+  "ledger": [
+    {
+      "day": 2,
+      "earned": 10357.35,
+      "spent": 4491.02,
+      "balance": 5866.33,
+      "welfare": 100,
+      "pandas": 3
+    },
+    {
+      "day": 1,
+      "earned": 17248.82,
+      "spent": 85609.36,
+      "balance": -68360.54,
+      "welfare": 94,
+      "pandas": 3
+    }
+  ],
+  "earned": 2705.12,
+  "spent": 2157.92,
+  "released": 0,
+  "rescued": 1,
+  "goals": [
+    0,
+    7,
+    9,
+    6,
+    1,
+    11,
+    10,
+    12
+  ],
+  "weather": "sun",
+  "speed": 0,
+  "eco": {
+    "points": 8.6736,
+    "done": [],
+    "mission": null,
+    "offered": 0,
+    "completed": 0
+  },
+  "biz": {
+    "schema": 1,
+    "ticket": 8,
+    "cafePrice": 5,
+    "shopPrice": 8,
+    "open": true,
+    "marketingUntil": 0,
+    "clean": 99.84,
+    "condition": 96.09,
+    "rating": 90.89,
+    "loan": 0,
+    "nextWorker": 11,
+    "people": [
+      {
+        "id": 1,
+        "name": "Lea A.",
+        "role": "care",
+        "shift": "flex",
+        "skill": 60,
+        "morale": 90
+      },
+      {
+        "id": 2,
+        "name": "Mika A.",
+        "role": "care",
+        "shift": "flex",
+        "skill": 60,
+        "morale": 90
+      },
+      {
+        "id": 3,
+        "name": "Hannah A.",
+        "role": "ranger",
+        "shift": "flex",
+        "skill": 60,
+        "morale": 90
+      },
+      {
+        "id": 4,
+        "name": "Noah A.",
+        "role": "vet",
+        "shift": "flex",
+        "skill": 60,
+        "morale": 90
+      },
+      {
+        "id": 5,
+        "name": "Samira A.",
+        "role": "care",
+        "shift": "flex",
+        "skill": 60,
+        "morale": 90
+      },
+      {
+        "id": 6,
+        "name": "Emil A.",
+        "role": "service",
+        "shift": "flex",
+        "skill": 60,
+        "morale": 78.97
+      },
+      {
+        "id": 7,
+        "name": "Lina A.",
+        "role": "service",
+        "shift": "flex",
+        "skill": 60,
+        "morale": 78.97
+      },
+      {
+        "id": 8,
+        "name": "Jonas A.",
+        "role": "guide",
+        "shift": "flex",
+        "skill": 60,
+        "morale": 70.4
+      },
+      {
+        "id": 9,
+        "name": "Aylin A.",
+        "role": "cleaner",
+        "shift": "flex",
+        "skill": 60,
+        "morale": 66
+      },
+      {
+        "id": 10,
+        "name": "Finn A.",
+        "role": "tech",
+        "shift": "flex",
+        "skill": 60,
+        "morale": 77.14
+      }
+    ],
+    "queue": 0,
+    "batches": [
+      {
+        "id": 63,
+        "n": 3,
+        "kind": "school",
+        "start": 339,
+        "leave": 363,
+        "legacy": false,
+        "cafeDone": true,
+        "shopDone": false,
+        "cafeBought": 1,
+        "shopBought": 0,
+        "guided": 3
+      },
+      {
+        "id": 64,
+        "n": 3,
+        "kind": "tourist",
+        "start": 340,
+        "leave": 360,
+        "legacy": false,
+        "cafeDone": true,
+        "shopDone": true,
+        "cafeBought": 1,
+        "shopBought": 2,
+        "guided": 2
+      },
+      {
+        "id": 65,
+        "n": 3,
+        "kind": "school",
+        "start": 341,
+        "leave": 361,
+        "legacy": false,
+        "cafeDone": true,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 3
+      },
+      {
+        "id": 66,
+        "n": 3,
+        "kind": "family",
+        "start": 342,
+        "leave": 364,
+        "legacy": false,
+        "cafeDone": true,
+        "shopDone": true,
+        "cafeBought": 1,
+        "shopBought": 1,
+        "guided": 2
+      },
+      {
+        "id": 67,
+        "n": 3,
+        "kind": "family",
+        "start": 343,
+        "leave": 362,
+        "legacy": false,
+        "cafeDone": true,
+        "shopDone": true,
+        "cafeBought": 1,
+        "shopBought": 0,
+        "guided": 2
+      },
+      {
+        "id": 68,
+        "n": 3,
+        "kind": "school",
+        "start": 344,
+        "leave": 364,
+        "legacy": false,
+        "cafeDone": true,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 1
+      },
+      {
+        "id": 69,
+        "n": 3,
+        "kind": "tourist",
+        "start": 345,
+        "leave": 364,
+        "legacy": false,
+        "cafeDone": true,
+        "shopDone": true,
+        "cafeBought": 2,
+        "shopBought": 2,
+        "guided": 0
+      },
+      {
+        "id": 70,
+        "n": 3,
+        "kind": "school",
+        "start": 346,
+        "leave": 367,
+        "legacy": false,
+        "cafeDone": false,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 0
+      },
+      {
+        "id": 71,
+        "n": 3,
+        "kind": "family",
+        "start": 347,
+        "leave": 368,
+        "legacy": false,
+        "cafeDone": true,
+        "shopDone": false,
+        "cafeBought": 2,
+        "shopBought": 0,
+        "guided": 1
+      },
+      {
+        "id": 72,
+        "n": 3,
+        "kind": "tourist",
+        "start": 348,
+        "leave": 368,
+        "legacy": false,
+        "cafeDone": true,
+        "shopDone": false,
+        "cafeBought": 2,
+        "shopBought": 0,
+        "guided": 1
+      },
+      {
+        "id": 73,
+        "n": 3,
+        "kind": "family",
+        "start": 349,
+        "leave": 368,
+        "legacy": false,
+        "cafeDone": true,
+        "shopDone": false,
+        "cafeBought": 1,
+        "shopBought": 0,
+        "guided": 0
+      },
+      {
+        "id": 74,
+        "n": 1,
+        "kind": "solo",
+        "start": 350,
+        "leave": 365,
+        "legacy": false,
+        "cafeDone": true,
+        "shopDone": true,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 0
+      },
+      {
+        "id": 75,
+        "n": 1,
+        "kind": "solo",
+        "start": 350,
+        "leave": 365,
+        "legacy": false,
+        "cafeDone": true,
+        "shopDone": true,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 0
+      },
+      {
+        "id": 76,
+        "n": 1,
+        "kind": "tourist",
+        "start": 350,
+        "leave": 371,
+        "legacy": false,
+        "cafeDone": false,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 3
+      },
+      {
+        "id": 77,
+        "n": 1,
+        "kind": "solo",
+        "start": 351,
+        "leave": 367,
+        "legacy": false,
+        "cafeDone": true,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 0
+      },
+      {
+        "id": 78,
+        "n": 2,
+        "kind": "tourist",
+        "start": 351,
+        "leave": 368,
+        "legacy": false,
+        "cafeDone": false,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 3
+      },
+      {
+        "id": 79,
+        "n": 3,
+        "kind": "family",
+        "start": 352,
+        "leave": 374,
+        "legacy": false,
+        "cafeDone": false,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 0
+      },
+      {
+        "id": 80,
+        "n": 3,
+        "kind": "tourist",
+        "start": 353,
+        "leave": 371,
+        "legacy": false,
+        "cafeDone": false,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 3
+      },
+      {
+        "id": 81,
+        "n": 3,
+        "kind": "family",
+        "start": 354,
+        "leave": 373,
+        "legacy": false,
+        "cafeDone": false,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 0
+      },
+      {
+        "id": 82,
+        "n": 3,
+        "kind": "tourist",
+        "start": 355,
+        "leave": 374,
+        "legacy": false,
+        "cafeDone": false,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 1
+      },
+      {
+        "id": 83,
+        "n": 3,
+        "kind": "tourist",
+        "start": 356,
+        "leave": 375,
+        "legacy": false,
+        "cafeDone": false,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 0
+      },
+      {
+        "id": 84,
+        "n": 3,
+        "kind": "family",
+        "start": 357,
+        "leave": 379,
+        "legacy": false,
+        "cafeDone": false,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 0
+      },
+      {
+        "id": 85,
+        "n": 3,
+        "kind": "tourist",
+        "start": 358,
+        "leave": 378,
+        "legacy": false,
+        "cafeDone": false,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 0
+      },
+      {
+        "id": 86,
+        "n": 3,
+        "kind": "school",
+        "start": 359,
+        "leave": 379,
+        "legacy": false,
+        "cafeDone": false,
+        "shopDone": false,
+        "cafeBought": 0,
+        "shopBought": 0,
+        "guided": 0
+      }
+    ],
+    "arrivalRemainder": 0,
+    "stats": {
+      "arrived": 72,
+      "admitted": 72,
+      "lost": 0,
+      "departed": 9,
+      "ratingSum": 853.42,
+      "cafeSales": 14,
+      "shopSales": 8
+    },
+    "flow": {
+      "subsidy": 1929.6,
+      "tickets": 576,
+      "cafe": 70,
+      "shop": 64,
+      "donation": 65.52,
+      "funding": 0,
+      "refund": 0,
+      "credit": 0,
+      "otherIn": 0,
+      "wages": 817.2,
+      "buildings": 1296.72,
+      "construction": 0,
+      "hiring": 0,
+      "supplies": 0,
+      "merchandise": 44,
+      "training": 0,
+      "marketing": 0,
+      "repair": 0,
+      "interest": 0,
+      "repayment": 0,
+      "otherOut": 0
+    },
+    "history": [
+      {
+        "day": 2,
+        "flow": {
+          "subsidy": 3837.6,
+          "tickets": 1128,
+          "cafe": 310,
+          "shop": 360,
+          "donation": 121.75,
+          "funding": 4600,
+          "refund": 0,
+          "credit": 0,
+          "otherIn": 0,
+          "wages": 1634.4,
+          "buildings": 2635.92,
+          "construction": 0,
+          "hiring": 0,
+          "supplies": 0,
+          "merchandise": 220.7,
+          "training": 0,
+          "marketing": 0,
+          "repair": 0,
+          "interest": 0,
+          "repayment": 0,
+          "otherOut": 0
+        },
+        "stats": {
+          "arrived": 141,
+          "admitted": 141,
+          "lost": 0,
+          "departed": 141,
+          "ratingSum": 13326.68,
+          "cafeSales": 62,
+          "shopSales": 45
+        },
+        "rating": 90.89,
+        "clean": 97.17,
+        "condition": 97.47,
+        "loan": 0
+      },
+      {
+        "day": 1,
+        "flow": {
+          "subsidy": 2460.48,
+          "tickets": 1224,
+          "cafe": 465,
+          "shop": 480,
+          "donation": 119.34,
+          "funding": 12500,
+          "refund": 0,
+          "credit": 0,
+          "otherIn": 0,
+          "wages": 1089.6,
+          "buildings": 1728.96,
+          "construction": 78430,
+          "hiring": 3700,
+          "supplies": 350,
+          "merchandise": 310.8,
+          "training": 0,
+          "marketing": 0,
+          "repair": 0,
+          "interest": 0,
+          "repayment": 0,
+          "otherOut": 0
+        },
+        "stats": {
+          "arrived": 153,
+          "admitted": 153,
+          "lost": 0,
+          "departed": 153,
+          "ratingSum": 14284.36,
+          "cafeSales": 93,
+          "shopSales": 60
+        },
+        "rating": 86.45,
+        "clean": 100,
+        "condition": 100,
+        "loan": 0
+      }
+    ],
+    "autoFood": true,
+    "autoMeds": true
+  },
+  "life": {
+    "schema": 1,
+    "nextGroup": 87,
+    "visits": {
+      "family": 27,
+      "school": 15,
+      "tourist": 27,
+      "solo": 3
+    },
+    "reviews": [
+      {
+        "day": 3,
+        "id": 62,
+        "kind": "tourist",
+        "n": 3,
+        "rating": 95,
+        "cafe": 1,
+        "shop": 1,
+        "guided": false
+      },
+      {
+        "day": 3,
+        "id": 61,
+        "kind": "family",
+        "n": 3,
+        "rating": 95,
+        "cafe": 1,
+        "shop": 1,
+        "guided": false
+      },
+      {
+        "day": 3,
+        "id": 60,
+        "kind": "family",
+        "n": 3,
+        "rating": 95,
+        "cafe": 1,
+        "shop": 1,
+        "guided": false
+      },
+      {
+        "day": 2,
+        "id": 58,
+        "kind": "tourist",
+        "n": 2,
+        "rating": 95,
+        "cafe": 1,
+        "shop": 1,
+        "guided": false
+      },
+      {
+        "day": 2,
+        "id": 59,
+        "kind": "tourist",
+        "n": 3,
+        "rating": 90,
+        "cafe": 0,
+        "shop": 1,
+        "guided": false
+      },
+      {
+        "day": 2,
+        "id": 56,
+        "kind": "tourist",
+        "n": 3,
+        "rating": 95,
+        "cafe": 1,
+        "shop": 1,
+        "guided": false
+      },
+      {
+        "day": 2,
+        "id": 55,
+        "kind": "tourist",
+        "n": 3,
+        "rating": 95,
+        "cafe": 1,
+        "shop": 1,
+        "guided": false
+      },
+      {
+        "day": 2,
+        "id": 50,
+        "kind": "school",
+        "n": 3,
+        "rating": 100,
+        "cafe": 1,
+        "shop": 0,
+        "guided": true
+      },
+      {
+        "day": 2,
+        "id": 53,
+        "kind": "tourist",
+        "n": 2,
+        "rating": 98,
+        "cafe": 1,
+        "shop": 1,
+        "guided": true
+      },
+      {
+        "day": 2,
+        "id": 54,
+        "kind": "family",
+        "n": 3,
+        "rating": 92,
+        "cafe": 1,
+        "shop": 0,
+        "guided": false
+      },
+      {
+        "day": 2,
+        "id": 57,
+        "kind": "solo",
+        "n": 1,
+        "rating": 87,
+        "cafe": 0,
+        "shop": 0,
+        "guided": false
+      },
+      {
+        "day": 2,
+        "id": 52,
+        "kind": "family",
+        "n": 2,
+        "rating": 92,
+        "cafe": 1,
+        "shop": 0,
+        "guided": false
+      },
+      {
+        "day": 2,
+        "id": 49,
+        "kind": "tourist",
+        "n": 3,
+        "rating": 100,
+        "cafe": 1,
+        "shop": 1,
+        "guided": true
+      },
+      {
+        "day": 2,
+        "id": 48,
+        "kind": "family",
+        "n": 3,
+        "rating": 90,
+        "cafe": 0,
+        "shop": 1,
+        "guided": false
+      },
+      {
+        "day": 2,
+        "id": 45,
+        "kind": "family",
+        "n": 3,
+        "rating": 97,
+        "cafe": 1,
+        "shop": 1,
+        "guided": true
+      },
+      {
+        "day": 2,
+        "id": 51,
+        "kind": "solo",
+        "n": 1,
+        "rating": 90,
+        "cafe": 0,
+        "shop": 1,
+        "guided": false
+      },
+      {
+        "day": 2,
+        "id": 42,
+        "kind": "family",
+        "n": 3,
+        "rating": 99,
+        "cafe": 1,
+        "shop": 1,
+        "guided": true
+      },
+      {
+        "day": 2,
+        "id": 47,
+        "kind": "tourist",
+        "n": 2,
+        "rating": 97,
+        "cafe": 1,
+        "shop": 1,
+        "guided": true
+      }
+    ],
+    "history": [
+      {
+        "day": 2,
+        "visits": {
+          "family": 39,
+          "school": 18,
+          "tourist": 40,
+          "solo": 7
+        }
+      }
+    ]
+  }
+}
